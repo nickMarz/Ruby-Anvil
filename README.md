@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This gem is no longer maintained.** Anvil now publishes an official Ruby gem, [`ruby-anvil`](https://rubygems.org/gems/ruby-anvil), at [anvilco/ruby-anvil](https://github.com/anvilco/ruby-anvil). Please use it instead of `anvil-ruby`. This repository is archived.
+
 # Anvil Ruby
 
 A Ruby gem for the [Anvil API](https://www.useanvil.com/docs/) - the fastest way to build document workflows.
