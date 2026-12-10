@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    anvil-ruby (0.2.0)
+    anvil-ruby (0.2.1)
       base64
 
 GEM

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1]
+
+### Changed
+- Deprecated. This gem is no longer maintained. Use the official [`ruby-anvil`](https://rubygems.org/gems/ruby-anvil) gem ([anvilco/ruby-anvil](https://github.com/anvilco/ruby-anvil)) instead.
+
 ## [0.1.0] - 2024-01-15
 
 ### Added

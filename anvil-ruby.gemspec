@@ -10,12 +10,11 @@ Gem::Specification.new do |spec|
   spec.authors       = ['Nick Marazzo']
   spec.email         = ['nick.marazzo@kodehealth.com']
 
-  spec.summary       = 'Ruby client for the Anvil API - document automation and e-signatures'
+  spec.summary       = 'DEPRECATED: use the official ruby-anvil gem instead'
   spec.description   = <<~DESC
-    Official Ruby client for the Anvil API. Anvil is a suite of tools for
-    managing document workflows including PDF filling, PDF generation from HTML/Markdown,
-    e-signatures, and webhooks. Built with zero runtime dependencies and designed
-    to be Rails-friendly while remaining framework agnostic.
+    DEPRECATED. This gem is no longer maintained. Anvil publishes an official
+    Ruby client as the ruby-anvil gem (https://rubygems.org/gems/ruby-anvil,
+    source: https://github.com/anvilco/ruby-anvil). Please switch to it.
   DESC
   spec.homepage      = 'https://github.com/nickMarz/Ruby-Anvil'
   spec.license       = 'MIT'
@@ -28,6 +27,12 @@ Gem::Specification.new do |spec|
     'documentation_uri' => 'https://www.rubydoc.info/gems/anvil-ruby',
     'rubygems_mfa_required' => 'true'
   }
+
+  spec.post_install_message = <<~MSG
+    anvil-ruby is deprecated and no longer maintained.
+    Use the official Anvil gem instead: gem install ruby-anvil
+    https://github.com/anvilco/ruby-anvil
+  MSG
 
   # Ruby version requirement
   spec.required_ruby_version = '>= 2.5.0'
